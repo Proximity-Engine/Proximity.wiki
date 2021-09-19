@@ -1,12 +1,12 @@
 ## Getting Started
 **Requires Java 16**
 
-To run, extract the archive somewhere on your PC and open a terminal in the same folder as `proximity.jar`, then run the following command:
+Download the archive from [the releases page](https://github.com/Haven-King/Proximity/releases) and extract it somewhere on your PC. Open a terminal in the same folder as `proximity.jar`, then run the following command:
 ```
 java -jar proximity.jar --cards=YOUR_DECK_LIST --template=normal.zip
 ```
 
-Each line of a card list should be in the format `{COUNT}x {CARD_NAME} ({SET_CODE}) [OPTIONS]`, e.g.
+The deck list should be a file in the same folder as proximity.jar. Each line of the card list should be in the format `{COUNT}x {CARD_NAME} ({SET_CODE}) [OPTIONS]`, e.g.
 ```
 1 Birds of Paradise (CN2)
 1x Birds of Paradise (SLD)
