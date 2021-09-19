@@ -1,0 +1,15 @@
+## Getting Started
+**Requires Java 16**
+
+To run, extract the archive somewhere on your PC and open a terminal in the same folder as `proximity.jar`, then run the following command:
+```
+java -jar proximity.jar --cards=YOUR_DECK_LIST --template=normal.zip
+```
+
+There are also a large number of [options](https://github.com/Haven-King/Proximity/wiki/Options#built-in-options) that you can use to customize your proxies.
+
+## Overrides
+Proximity allows you to override any properties of a card you'd like! You need to know the [name of the fields](https://scryfall.com/docs/api/cards) you're overriding. Then, it's as easy as a flag on your card:
+<pre>
+1x Avacyn, Angel of Hope (2xm) --use_official_art=false --border=false --artist_outline=true <b>--override=artist:SomeCustomArtist</b>
+</pre>
