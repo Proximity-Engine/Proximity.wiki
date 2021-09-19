@@ -6,6 +6,23 @@ To run, extract the archive somewhere on your PC and open a terminal in the same
 java -jar proximity.jar --cards=YOUR_DECK_LIST --template=normal.zip
 ```
 
+Each line of a card list should be in the format `{COUNT}x {CARD_NAME} ({SET_CODE}) [OPTIONS]`, e.g.
+```
+1 Birds of Paradise (CN2)
+1x Birds of Paradise (SLD)
+1 Champion's Helm
+1 Hammer of Nazahn
+1 Kaldra Compleat
+1 Mask of Avacyn
+1 Spirit Link
+1 Sword of Feast and Famine
+1 Whispersilk Cloak
+1 Worldslayer
+```
+
+*Note: the set code and `x` after the card count are optional*
+
+## Options
 There are also a large number of [options](https://github.com/Haven-King/Proximity/wiki/Options#built-in-options) that you can use to customize your proxies.
 
 ## Overrides
