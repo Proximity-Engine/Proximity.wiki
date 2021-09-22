@@ -31,5 +31,6 @@ To apply an option to an individual card, append it to the end of the card line:
 Templates are also able to define options with their own default values. The included "normal" template has the following options:
 | Name | Type | Default | Description |
 | ---  | --- | --- | --- |
-| `border` | `boolean` | `true` | Render the background and black border of the card |
-| `artist_outline` | `boolean` | `false` | Render an outline around the artist text
+| `border` | `String` | `black` | Render the background and black border of the card<br>Currently, only supported options are `black` and `none` |
+| `artist_outline` | `boolean` | `false` | Render an outline around the artist text<br>*Not currently supported*
+| `copyright` | `boolean` | Show copyright text in bottom right
