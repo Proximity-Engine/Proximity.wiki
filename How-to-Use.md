@@ -1,7 +1,7 @@
 ## Getting Started
 **Requires Java 16**
 
-Download the archive from [the releases page](https://github.com/Haven-King/Proximity/releases) and extract it somewhere on your PC. Open a terminal in the same folder as `proximity.jar`, then run the following command:
+Download the jar file from [the releases page](https://github.com/Haven-King/Proximity/releases) and put it somewhere on your computer. In the same folder, create a folder named `templates`. Any templates you want to use should go in this folder.
 ```
 java -jar proximity.jar --cards=YOUR_DECK_LIST --template=normal.zip
 ```
