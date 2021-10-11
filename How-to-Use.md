@@ -6,6 +6,8 @@ Download the archive from [the releases page](https://github.com/Haven-King/Prox
 java -jar proximity.jar --cards=YOUR_DECK_LIST --template=normal.zip
 ```
 
+*Note: the name of the default template may vary depending on your version of Proximity*
+
 The deck list should be a file in the same folder as proximity.jar. Each line of the card list should be in the format `{COUNT}x {CARD_NAME} ({SET_CODE}) [OPTIONS]`, e.g.
 ```
 1 Birds of Paradise (CN2)
