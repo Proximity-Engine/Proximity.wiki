@@ -1,8 +1,9 @@
 ## Existing Templates
-| Template Name | Author | Download |
-| --- | --- | :-: | 
+| Template Name | Author | Download | |
+| --- | --- | :-: | -- |
 | Chilli's M15 | ChilliAxe and Haven King | [⭳](https://github.com/Haven-King/Proximity/releases) |
-| Extended | and0ne | [⭳](https://drive.google.com/drive/folders/1P4l7t-yz_FpGLTSTeJRrCo9SotkTpTo_?usp=sharing) |
+| Extended | and0ne | [⭳](https://drive.google.com/drive/folders/1HuUqYaEV4iXe7GugV-UgsZhmdYCCT94J?usp=sharing) | ![](https://media.discordapp.net/attachments/898909953434193920/898913489698041866/preview2.png?width=491&height=670)
+| Extended (Black) | and0ne | [⭳](https://drive.google.com/drive/folders/1rtueU2VXdBvO8YIKYCI64-unxIs58TaN?usp=sharing) | ![](https://media.discordapp.net/attachments/898909953434193920/898913452804943902/preview.png?width=491&height=670)
 | Werewolves | Demon1337 | [⭳](https://drive.google.com/drive/folders/1QzsHzbhJjLKjkTo0c3bKBvmAhcTlI8ek?usp=sharing)
 | Pinlines | Demon1337 | [⭳](https://drive.google.com/drive/folders/1jsmPrfnH3KwptwnSAhACnsOr0WWJYsAH?usp=sharing)
 | Mystical Archive | Demon1337 | [⭳](https://drive.google.com/drive/folders/1-KnjiQTU91SG1aSmI7XHJz0kCBQ-FzJh?usp=sharing)
