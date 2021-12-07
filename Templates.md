@@ -2,7 +2,7 @@
 
 | Template Information | Preview |
 | --- | :-: |
-| **Chilli's M15**<br>By ChilliAxe and Haven King<br>[Download](https://github.com/Haven-King/Proximity/releases) | ![](https://media.discordapp.net/attachments/544371936650723328/899046784767230003/3_Cosima_God_of_the_Voyage.png?width=328&height=448)
+| **M15 Master Template**<br>By ChilliAxe and Haven King<br>[Download](https://github.com/Proximity-Engine/M15-Master-Template/releases) | ![](https://media.discordapp.net/attachments/544371936650723328/899046784767230003/3_Cosima_God_of_the_Voyage.png?width=328&height=448)
 | **Extended**<br>By and0ne<br>[Download](https://drive.google.com/drive/folders/1HuUqYaEV4iXe7GugV-UgsZhmdYCCT94J?usp=sharing) | ![](https://media.discordapp.net/attachments/898909953434193920/898913489698041866/preview2.png?width=328&height=448)
 | **Extended (Black)**<br>By and0ne<br>[Download](https://drive.google.com/drive/folders/1rtueU2VXdBvO8YIKYCI64-unxIs58TaN?usp=sharing) | ![](https://media.discordapp.net/attachments/898909953434193920/898913452804943902/preview.png?width=328&height=448)
 | **Werewolves**<br>By Demon1337<br>[Download](https://drive.google.com/drive/folders/1QzsHzbhJjLKjkTo0c3bKBvmAhcTlI8ek?usp=sharing) | ![](https://media.discordapp.net/attachments/544371936650723328/899051175180115968/Preview_FRONT.png?width=328&height=448)![](https://media.discordapp.net/attachments/544371936650723328/899051190569013258/Preview_BACK.png?width=328&height=448)
