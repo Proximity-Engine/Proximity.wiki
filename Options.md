@@ -21,16 +21,12 @@ To apply an option to an individual card, append it to the end of the card line:
 ## Built-in Options
 | Name | Type | Default | Description |
 | ---  | --- | --- | --- |
-| `use_official_art` | `boolean` | `false` | Download Scryfall's art crop and use it in the render |
-| `reminder_text` | `boolean` | `false` | Show reminder text |
 | `debug` | `boolean` | `false` | If enabled, boxes will be drawn around text bounds and there will be some very verbose log output<br>*Note: Can only be applied to the entire batch* |
 | `threads` | `int` | 10 | The number of threads to use when rendering cards<br>*Note: Can only be applied to the entire batch* |
 
 
 ## Template Options
-Templates are also able to define options with their own default values. The included "normal" template has the following options:
-| Name | Type | Default | Description |
-| ---  | --- | --- | --- |
-| `border` | `String` | `black` | Render the background and black border of the card<br>Currently, only supported options are `black` and `none` |
-| `artist_outline` | `boolean` | `false` | Render an outline around the artist text<br>*Not currently supported*
-| `copyright` | `boolean` | Show copyright text in bottom right
+Templates are also able to define options with their own default values. You can see a list of options provided by your template by adding the `--help` flag to your command:
+```
+java -jar proximity.jar --template=M15-Master-Template.zip --help
+```
